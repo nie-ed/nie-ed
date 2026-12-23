@@ -1,6 +1,12 @@
 # Hi there 👋
 
-I am a student at the University of Helsinki, studying a bachelor's degree in computer science. From my studies I have experience of multiple different programming languages, web development, testing, databases and mathematics. From my previous work I have gathered experience in software development in an agile Scrum team, back-end development, and unit and integration testing.
+I am a Master's student in Data Science at the University of Helsinki, having completed my Bachelor's degree in Computer Science.
+
+Through my studies, I have gained experience in programming, data analysis, statistics, machine learning, databases, web development and software testing. I have worked with several programming languages and technologies, including Python, R, SQL and TypeScript.
+
+My professional experience includes software development in an Agile Scrum team, back-end development, and unit and integration testing. This has given me a solid foundation in software engineering, problem-solving and collaborative development.
+
+I am interested in data science, data analysis and software development, and I am looking for opportunities to apply and further develop my skills.
 
 My projects in GitHub include an AI for Chess using a Minimax algorithm, a Tetris game, various Full Stack exercises and web development projects with SQL databases.
 
